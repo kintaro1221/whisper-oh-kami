@@ -1934,7 +1934,7 @@ Apache License
 
 ---
 
-## dompurify@3.4.17
+## dompurify@3.5.1
 
 License: (MPL-2.0 OR Apache-2.0)
 
@@ -5096,7 +5096,7 @@ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ---
 
-## ws@8.21.0
+## ws@8.23.1
 
 License: MIT
 
